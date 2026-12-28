@@ -21,8 +21,6 @@ require("lazy").setup({
 
   -- { "folke/tokyonight.nvim", config = function() vim.cmd.colorscheme "tokyonight" end },
 
-  { "catppuccin/nvim", name = "catppuccin", config = function() vim.cmd.colorscheme "catppuccin" end, priority = 1000 },
-
   -- spec = "gorsh.lazy",
   spec = {
     -- import your plugins

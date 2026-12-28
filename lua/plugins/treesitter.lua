@@ -1,5 +1,6 @@
 return {
     "nvim-treesitter/nvim-treesitter",
+    branch = "master",
     build = ":TSUpdate",
     enable = true,
     config = function ()
@@ -14,11 +15,13 @@ return {
               "heex",
               "html",
               "javascript",
+              "json",
               "lua",
               "python",
               "typescript",
               "vim",
               "vimdoc",
+              "yaml",
             },
           sync_install = false,
           highlight = {

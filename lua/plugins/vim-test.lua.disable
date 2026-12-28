@@ -11,6 +11,13 @@ return {
     -- vim.keymap.set("n", "<leader>g", ":TestVisit<CR>", {})
     -- vim.cmd("let test#strategy = 'vimux'")
   -- end,
+
+  -- "vim-test/vim-test",
+  --    keys = {
+  --        { "<leader>Tf", "<cmd>TestFile<CR>",    silent = true, desc = "Run this file" },
+  --        { "<leader>Tn", "<cmd>TestNearest<CR>", silent = true, desc = "Run nearest test" },
+  --        { "<leader>Tf", "<cmd>TestLast<CR>",    silent = true, desc = "Run last test" },
+  --   },
   {
     "nvim-neotest/neotest",
     dependencies = {

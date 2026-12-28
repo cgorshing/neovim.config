@@ -63,12 +63,6 @@ vim.diagnostic.config({
 })
 
 
--- Will these commands become default in a build of NeoVim that isn't released yet?
--- On a youtube video where TJ was using these, someone mentioned to install the nightly build.
-vim.keymap.set('n', 'grn', vim.lsp.buf.rename)
-vim.keymap.set('n', 'gra', vim.lsp.buf.code_action)
-vim.keymap.set('n', 'grr', vim.lsp.buf.references)
-
 vim.g.have_nerd_font = true
 
 -- vim.api.nvim_create_autocmd('sdflkj', 0)
@@ -84,9 +78,9 @@ vim.g.have_nerd_font = true
 vim.api.nvim_create_autocmd({"BufNewFile", "BufRead"}, {
   pattern = "*.py",
   callback = function()
-    vim.opt.tabstop = 2
-    vim.opt.softtabstop = 2
-    vim.opt.shiftwidth = 2
+    vim.opt_local.tabstop = 2
+    vim.opt_local.softtabstop = 2
+    vim.opt_local.shiftwidth = 2
     -- vim.opt.textwidth = 79
     -- vim.opt.colorcolumn = "79"
   end
@@ -95,9 +89,9 @@ vim.api.nvim_create_autocmd({"BufNewFile", "BufRead"}, {
 vim.api.nvim_create_autocmd({"BufNewFile", "BufRead"}, {
   pattern = {"*.lua"},
   callback = function()
-    vim.opt.tabstop = 2
-    vim.opt.softtabstop = 2
-    vim.opt.shiftwidth = 2
+    vim.opt_local.tabstop = 2
+    vim.opt_local.softtabstop = 2
+    vim.opt_local.shiftwidth = 2
   end
 })
 
